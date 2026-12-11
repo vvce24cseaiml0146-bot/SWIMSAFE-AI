@@ -1,0 +1,41 @@
+{
+  "evaluation_type": "held-out test evaluation",
+  "split": "test",
+  "model": "models/runs/swimming_drowning_full_20261116/weights/best.pt",
+  "images": 747,
+  "instances": 1521,
+  "precision": 0.645,
+  "recall": 0.555,
+  "map50": 0.591,
+  "map50_95": 0.305,
+  "per_class": [
+    {
+      "class_name": "Drowning",
+      "images": 593,
+      "instances": 787,
+      "precision": 0.7,
+      "recall": 0.745,
+      "map50": 0.771,
+      "map50_95": 0.413
+    },
+    {
+      "class_name": "Person out of water",
+      "images": 41,
+      "instances": 71,
+      "precision": 0.517,
+      "recall": 0.282,
+      "map50": 0.293,
+      "map50_95": 0.159
+    },
+    {
+      "class_name": "Swimming",
+      "images": 249,
+      "instances": 663,
+      "precision": 0.719,
+      "recall": 0.638,
+      "map50": 0.707,
+      "map50_95": 0.344
+    }
+  ],
+  "note": "Values copied from the completed Ultralytics test-split evaluation output."
+}

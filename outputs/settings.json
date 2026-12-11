@@ -1,0 +1,9 @@
+{
+  "confidence": 0.3,
+  "alert_confidence": 0.6,
+  "alert_frames": 3,
+  "image_size": 416,
+  "frame_skip": 2,
+  "resize_width": 960,
+  "camera_index": 0
+}

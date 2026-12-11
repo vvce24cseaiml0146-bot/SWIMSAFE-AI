@@ -1,0 +1,4 @@
+class_name,images,instances,precision,recall,map50,map50_95
+Drowning,593,787,0.7,0.745,0.771,0.413
+Person out of water,41,71,0.517,0.282,0.293,0.159
+Swimming,249,663,0.719,0.638,0.707,0.344

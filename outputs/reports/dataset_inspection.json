@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-11-16T06:19:21.938248+00:00",
+  "data_yaml": "C:\\Users\\Lenovo\\Desktop\\mini_project\\dataset\\swimming_drowning.roboflow.yaml",
+  "dataset_root": "C:\\Users\\Lenovo\\Desktop\\mini_project\\Swimming and Drowning Detection.v1i.yolov8 (1)",
+  "class_names": {
+    "0": "Drowning",
+    "1": "Person out of water",
+    "2": "Swimming"
+  },
+  "class_mapping_issues": [],
+  "splits": {
+    "train": {
+      "images": 10140,
+      "label_files": 10140,
+      "labels_found": 10140,
+      "missing_labels": 0,
+      "empty_labels": 0,
+      "corrupt_images": 0,
+      "annotations": 18752,
+      "class_distribution": {
+        "0": 10867,
+        "1": 616,
+        "2": 7269
+      },
+      "errors": []
+    },
+    "val": {
+      "images": 1478,
+      "label_files": 1478,
+      "labels_found": 1478,
+      "missing_labels": 0,
+      "empty_labels": 0,
+      "corrupt_images": 0,
+      "annotations": 2748,
+      "class_distribution": {
+        "0": 1577,
+        "1": 98,
+        "2": 1073
+      },
+      "errors": []
+    },
+    "test": {
+      "images": 747,
+      "label_files": 747,
+      "labels_found": 747,
+      "missing_labels": 0,
+      "empty_labels": 0,
+      "corrupt_images": 0,
+      "annotations": 1521,
+      "class_distribution": {
+        "0": 787,
+        "1": 71,
+        "2": 663
+      },
+      "errors": []
+    }
+  },
+  "errors": [],
+  "warnings": [],
+  "valid": true
+}

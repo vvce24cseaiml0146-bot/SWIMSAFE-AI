@@ -1,0 +1,11 @@
+# Project-owned integration configuration. The downloaded Roboflow dataset is
+# referenced in place; no image or annotation files are copied or modified.
+path: ../Swimming and Drowning Detection.v1i.yolov8 (1)
+train: train/images
+val: valid/images
+test: test/images
+nc: 3
+names:
+  0: Drowning
+  1: Person out of water
+  2: Swimming

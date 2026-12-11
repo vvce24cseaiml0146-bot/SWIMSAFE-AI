@@ -1,0 +1,21 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.streamlit/secrets.toml
+
+# Dataset files
+Swimming and Drowning Detection.v1i.yolov8 (1)/
+
+# Training outputs
+/runs/
+models/runs/logs/
+*.log
+*.db
+
+# Generated video outputs
+outputs/detections/*.mp4
+
+# Backup files
+app_backup.py
